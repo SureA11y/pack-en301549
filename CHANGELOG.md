@@ -4,6 +4,10 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- `docs/RULE_CATALOG.md` lists `link-line-contrast`, new in core 1.21, under 9.1.4.11 Non-text contrast in both versions. The rule map follows the installed core, so scans with core 1.21 already count it. It is manual: it asks and never fails.
+
 ## [1.5.0] - 2026-11-22
 
 Needs `@surea11y/core` 1.18 or later (`^1.18.0`). For core 1.17, use 1.4; for core 1.16, use 1.3; for core 1.13 to 1.15, use 1.2.
