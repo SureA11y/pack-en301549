@@ -47,7 +47,7 @@ Each groups rules into one result, as a WCAG rollup does; the standard's own rep
 | `en301549-V3.2.1-9.1.3.5` | Identify input purpose | `autocomplete-valid` |
 | `en301549-V3.2.1-9.1.4.1` | Use of colour | `link-in-text-block` |
 | `en301549-V3.2.1-9.1.4.10` | Reflow | `reflow-horizontal-scroll` |
-| `en301549-V3.2.1-9.1.4.11` | Non-text contrast | `css-focus-indicator-suppressed`, `symbol-graphic-contrast` |
+| `en301549-V3.2.1-9.1.4.11` | Non-text contrast | `css-focus-indicator-suppressed`, `link-line-contrast`, `symbol-graphic-contrast` |
 | `en301549-V3.2.1-9.1.4.12` | Text spacing | `avoid-inline-spacing`, `text-spacing-content-loss` |
 | `en301549-V3.2.1-9.1.4.2` | Audio control | `no-autoplay-audio` |
 | `en301549-V3.2.1-9.1.4.3` | Contrast (minimum) | `contrast-computable`, `contrast-minimum` |
@@ -78,7 +78,7 @@ Each groups rules into one result, as a WCAG rollup does; the standard's own rep
 | `en301549-V4.1.1-9.1.3.5` | Identify input purpose | `autocomplete-valid` |
 | `en301549-V4.1.1-9.1.4.1` | Use of colour | `link-in-text-block` |
 | `en301549-V4.1.1-9.1.4.10` | Reflow | `reflow-horizontal-scroll` |
-| `en301549-V4.1.1-9.1.4.11` | Non-text contrast | `css-focus-indicator-suppressed`, `symbol-graphic-contrast` |
+| `en301549-V4.1.1-9.1.4.11` | Non-text contrast | `css-focus-indicator-suppressed`, `link-line-contrast`, `symbol-graphic-contrast` |
 | `en301549-V4.1.1-9.1.4.12` | Text spacing | `avoid-inline-spacing`, `text-spacing-content-loss` |
 | `en301549-V4.1.1-9.1.4.2` | Audio control | `no-autoplay-audio` |
 | `en301549-V4.1.1-9.1.4.3` | Contrast (minimum) | `contrast-computable`, `contrast-minimum` |
